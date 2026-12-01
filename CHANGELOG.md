@@ -42,6 +42,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The upstream stale-issue bot (`stale.yml`), and Dependabot with its
   auto-merge; Renovate's org config covers updates.
 
+### Fixed
+
+- `.sdlc/bin/sdlc` is sdlc's current bootstrap again: cosign comes from Red Hat's hardened image on registry.access.redhat.com, never ghcr.io (a2130).
+
 ## [0.22.4] - 2026-11-14
 
 ### Fixed
