@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   v1.52.0 XII Triage, gatehouse#161).
 
 ### Changed
+- ci.yml's `gate` job gains `id-token: write`, so sdlc's scott-rules check can ask the Ashigaru Desk whether Scott approved a fenced rule change (a2271).
 - CI is the fleet's one `ci.yml` (sdlc 0.15), configured in `[tool.sdlc]`.
   It replaces the Gatehouse, constitution, security, Ashigaru and container
   workflows: the image is built, booted over MCP stdio, scanned, signed and
